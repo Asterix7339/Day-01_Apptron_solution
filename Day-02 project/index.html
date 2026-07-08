@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-[url('./img/background.jpg')] bg-cover bg-no-repeat p-0 m-0">
+    <header>
+        <nav class="flex">
+            <span class="text-orange-500 text-5xl font-bold w-2/4 p-5">PraRoz</span>
+            <ul class="flex lg:flex justify-between w-2/4 text-white text-xl  pt-6 pr-6 mr-5">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Design</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+        </nav>
+         <div class="flex flex-col lg:flex-row justify-between overflow-x-hidden">   
+            <div class="ml-5  w-200 ">
+                <h2 class="text-4xl lg:text-6xl text-white font-bold mt-40 items-center">Web Design &</h2>   
+                <h1 class="text-7xl text-orange-500 font-bold">Development</h1>
+                <h2 class="text-4xl lg:text-6xl text-white font-bold">Course</h2>
+                <p class="text-xl text-white mt-5">Web design is a specialisaion of the design stream. they also use HTML.<br>
+                css.WYSIWYG editing software , mark validator etc. <br>
+                to create design elements </p>
+                <button class="bg-orange-500 w-40 h-10 rounded-xl mt-5">Join Us</button>
+            </div>
+
+
+
+            <div class="bg-black/50 rounded-xl w-120 mt-10 flex flex-col mr-20">
+                <div class="w-100 bg-white ml-10 rounded-lg mt-5 h-20 flex flex justify-center items-center">
+                    <h3 class="font-bold text-2xl ">Login here</h3>
+                    
+                </div>
+                <div class="w-100 ml-10 mt-10 ">
+                    <input type="email" placeholder="Enter your email" class="text-white p-3 outline-none border-b w-100 border-white font-bold text-xl ">
+                    <input type="password" placeholder="Enter your Password here" class="mt-4 outline-none border-b border-white p-3 w-100 text-white font-bold text-xl ">
+                    <button class="rounded-xl bg-orange-500 w-100 mt-10 h-10 font-bold text-xl">Login</button>
+                    <p class="text-center mt-2 text-white">Don't have an account? <br> <a href="#" class="text-orange-500">Sign up</a> here</p>
+                    <p class="text-white text-center mt-3">Log in with</p>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+</html>
